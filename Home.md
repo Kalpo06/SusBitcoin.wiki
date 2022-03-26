@@ -1,0 +1,12 @@
+Welcome to the SusBitcoin wiki!
+
+SusBitcoin is what you deserve! Just free BitCoins (don't take it seriously)
+You can be a sussy baka just pressing one button and yea like that
+Just be sussy baka and install my sussy baka app.
+
+I used unity's particle system btw plz like.
+and if u are a fucking 8 years old boy and u want free bitcoins install my application.
+
+"I just wanna go home and eat a fucking banana" -Bill Gates Official rating my app
+"U sus" -Banana man
+"You can't even make a fucking wiki page noob" -daddy sussy
