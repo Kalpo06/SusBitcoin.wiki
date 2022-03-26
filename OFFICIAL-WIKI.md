@@ -11,6 +11,6 @@ and if u are a fucking 8 years old boy and u want free bitcoins install my appli
 
 "U sus" -Banana man
 
-"You can't even make a fucking wiki page noob" -daddy sussy## # 
+"You can't even make a fucking wiki page noob" -daddy sussy
 
 Also i used .NET Core but shut the fuck up nobody cares about this shitty app plz subscribe to my youtube channel lol 
