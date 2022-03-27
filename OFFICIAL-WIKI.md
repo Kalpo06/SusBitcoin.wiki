@@ -14,3 +14,5 @@ and if u are a fucking 8 years old boy and u want free bitcoins install my appli
 "You can't even make a fucking wiki page noob" -daddy sussy
 
 Also i used .NET Core but shut the fuck up nobody cares about this shitty app plz subscribe to my youtube channel lol 
+![Immagine 2022-03-27 220327](https://user-images.githubusercontent.com/89683955/160298898-c3da5b1c-9972-48fe-9c3a-bb8ac6897dce.png)
+
